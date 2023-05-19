@@ -23,7 +23,7 @@
 | `price`         | string        | not null                  |
 | `created at`    | datetime      | not null                  |
 | `updated at`    | datetime      | not null                  |
-* `has_many cart_items`
+* `has_many reviews`
 * index on `name` (maybe price? if we're sorting/filtering by price on listings pages?)
 
 
