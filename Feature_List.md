@@ -5,7 +5,7 @@ Samazon, an Amazon clone, is an online retailer that allows customers to conveni
 
 
 ### 1. Hosting (05/26/2023)
-### 2. New account creation, login, and guest/demo login (05/29, 2 days)
+### 2. User Auth (Account Creation, Login, Demo) (05/29, 2 days)
 Users can sign up, sign in, log out
 Users can use a demo login to try the site
 Users can't use certain features without logging in (adding items to cart and purchasing)
