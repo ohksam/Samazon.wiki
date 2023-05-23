@@ -4,15 +4,15 @@
 | **column name**   | **data type** | **details**               |
 |-------------------|---------------|---------------------------|
 | `id`              | bigint        | primary key, not null     |
-| `username`        | string        | indexed, not null, unique |
+| `name`            | string        | indexed, not null, unique |
 | `email`           | string        | indexed, not null, unique |
 | `session token`   | string        | indexed, not null, unique |
 | `password digest` | string        | not null                  |
 | `created at`      | datetime      | not null                  |
 | `updated at`      | datetime      | not null                  |
+* `has_one cart`
 * `has_many reviews`
-* `has_many cart_items`
-* indexes on `username, email, session_token` - unique
+* indexes on `name, email, cart, session_token` - unique
 
 ## `Products`
 | **column name** | **data type** | **details**               |
@@ -43,6 +43,18 @@
 * indexes on `title, body`
 * index on `[product_id, reviewer_id], unique: true`
 
+## `Cart`
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | bigint        | primary key, not null |
+| `user_id`       | integer       | foreign key, not null |
+| `created at`    | datetime      | not null              |
+| `updated at`    | datetime      | not null              |
+* `belongs_to user`
+* `has_many cart items`
+* index on `user_id`(?)
+
+
 ## `Cart Items`
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
@@ -52,5 +64,5 @@
 | `created at`    | datetime      | not null              |
 | `updated at`    | datetime      | not null              |
 * `belongs_to product`
-* `belongs_to user`
+* `belongs_to cart`
 * index on `[product_id, consumer_id], unique: true`
