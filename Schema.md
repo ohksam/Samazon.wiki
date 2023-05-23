@@ -20,7 +20,7 @@
 | `id`            | bigint        | primary key, not null     |
 | `name`          | string        | indexed, not null         |
 | `description`   | string        | not null                  |
-| `price`         | string        | not null                  |
+| `price`         | float         | not null                  |
 | `created at`    | datetime      | not null                  |
 | `updated at`    | datetime      | not null                  |
 * `has_many reviews`
