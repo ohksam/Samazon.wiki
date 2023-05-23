@@ -1,40 +1,58 @@
 ```js
 {
   entities: {
-    chirps: {
+    products: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        name: "White Noise Sound Machine",
+        description: "This White Noise Sound Machine includes 6 digitally recorded relaxing sounds designed to mimic the natural environment: 
+            White Noise, Thunder, Ocean, Rain, Summer Night, and Brook",
+        price: 20
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        name: "Memory Foam Pillow",
+        description: "Soft, breathable bamboo modal cover for maximum airflow.",
+        price: 50
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        name: "Charmin' Toilet Paper 20-ct",
+        description: "Pack contains 6 Mega Rolls (244 Sheets Per Roll) of Charmin Ultra Soft Toilet Paper",
+        price: 23
       }
     },
     users: {
       11: {
         id: 11,
-        username: "blue_macaw",
-        imgUrl: null       
+        name: "Sam Oh",
+        email: abc123@mail.com,
+        session_token: [FILTERED],
+        password_digest: [FILTERED]       
       },
       25: {
         id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        name: "John Cena",
+        email: YouCantSee@me.com,
+        session_token: [YOU CAN'T],
+        password_digest: [SEE ME]
       }
     },
-    likes: {
+    cart_items: {
+        1: {
+           id: 1,
+           product_id: 1,
+           consumer_id: 25
+        }
+    },
+    reviews: {
         1: {
            id: 1, 
-           userId: 2,
-           chirpId: 1
+           title: "Best Sleep of my Life",
+           body: "This is a great white noise machine - I live on a busy street, but this helps me sleep soundly through the night",
+           rating: 9,
+           product_id: 1,
+           reviewer_id: 25
         }
     }
   },
