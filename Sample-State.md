@@ -61,7 +61,8 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    (bonus?) shippingForm: ["Invalid mailing address"],
+    addCartItem ["Item is out of stock"],
+    (bonus?) shippingForm: ["Invalid mailing address"]
   },
   session: { currentUserId: 67 }
 }
