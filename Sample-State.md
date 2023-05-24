@@ -17,7 +17,7 @@
       },
       3: {
         id: 3,
-        name: "Charmin' Toilet Paper 20-ct",
+        name: "Charmin' Toilet Paper Pack",
         description: "Pack contains 6 Mega Rolls (244 Sheets Per Roll) of Charmin Ultra Soft Toilet Paper",
         price: 23
       }
@@ -33,31 +33,32 @@
       2: {
         id: 2,
         name: "John Cena",
-        email: YouCantSee@me.com,
+        email: youcantsee@me.com,
         session_token: [YOU CAN'T],
         password_digest: [SEE ME]
       }
     },
     cart_items: {
-        1: {
-           id: 1,
-           product_id: 1,
-           consumer_id: 2
-        }
+      1: {
+         id: 1,
+         product_id: 1,
+         consumer_id: 2
+      }
     },
     reviews: {
-        1: {
-           id: 1, 
-           title: "Best Sleep of my Life",
-           body: "This is a great white noise machine - I live on a busy street, but this helps me sleep soundly through the night",
-           rating: 9,
-           product_id: 1,
-           reviewer_id: 2
-        }
+      1: {
+         id: 1, 
+         title: "Best Sleep of my Life",
+         body: "This is a great white noise machine - I live on a busy street, but this helps me sleep soundly through the night",
+         rating: 9,
+         product_id: 1,
+         reviewer_id: 2
+      }
     }
   },
   ui: {
-    modal: true/false
+    modal: true/false,
+    loading: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"],
