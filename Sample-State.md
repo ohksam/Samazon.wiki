@@ -23,15 +23,15 @@
       }
     },
     users: {
-      11: {
-        id: 11,
+      1: {
+        id: 1,
         name: "Sam Oh",
         email: abc123@mail.com,
         session_token: [FILTERED],
         password_digest: [FILTERED]       
       },
-      25: {
-        id: 25,
+      2: {
+        id: 2,
         name: "John Cena",
         email: YouCantSee@me.com,
         session_token: [YOU CAN'T],
@@ -42,7 +42,7 @@
         1: {
            id: 1,
            product_id: 1,
-           consumer_id: 25
+           consumer_id: 2
         }
     },
     reviews: {
@@ -52,18 +52,17 @@
            body: "This is a great white noise machine - I live on a busy street, but this helps me sleep soundly through the night",
            rating: 9,
            product_id: 1,
-           reviewer_id: 25
+           reviewer_id: 2
         }
     }
   },
   ui: {
-    loading: true/false,
     modal: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    (bonus?) shippingForm: ["Invalid mailing address"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 67 }
 }
 ```
