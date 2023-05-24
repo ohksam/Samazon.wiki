@@ -4,4 +4,4 @@ Welcome to the Samazon Wiki!
 
 * [Feature List](Feature_List)
 * [Schema](Schema)
-* [Sample State](Sample State)
+* [Sample State](Sample_State)
