@@ -34,7 +34,7 @@
         id: 2,
         name: "John Cena",
         email: youcantsee@me.com,
-        session_token: [YOU CAN'T],
+        session_token: [YOU CANT],
         password_digest: [SEE ME]
       }
     },
