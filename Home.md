@@ -1,5 +1,7 @@
 Welcome to the Samazon Wiki!
 
+* Live Site Placeholder
+
 # Samazon Design Documents
 
 * [Feature List](Feature-List)
