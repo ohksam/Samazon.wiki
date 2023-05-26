@@ -6,7 +6,9 @@
     * `SessionForm`
 * `/signup`
     * `SessionForm`
-* `/users/:userId/cart`
+* `/users/cart`
     * `CartShow`
 * `/products/:productId/reviews`
     * `ProductReviewIndex`
+* `/products/:productId
+    * `ProductShow`
