@@ -62,7 +62,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    addCartItem ["Item is out of stock"],
+    addCartItem: ["Item is out of stock"],
     (bonus?) shippingForm: ["Invalid mailing address"]
   },
   session: { currentUserId: 67 }
