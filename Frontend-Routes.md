@@ -10,5 +10,5 @@
     * `CartShow`
 * `/products/:productId/reviews`
     * `ProductReviewIndex`
-* `/products/:productId
+* `/products/:productId`
     * `ProductShow`
