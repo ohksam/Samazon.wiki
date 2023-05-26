@@ -38,7 +38,7 @@
         password_digest: [SEE ME]
       }
     },
-    cart_items: {
+    cartItems: {
       1: {
          id: 1,
          product_id: 1,
