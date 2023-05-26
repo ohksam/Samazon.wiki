@@ -47,13 +47,14 @@
 
 
 ## `Cart Items`
-| **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| `id`            | bigint        | primary key, not null |
-| `product_id`    | integer       | foreign key, not null |
-| `consumer_id` | integer       | foreign key, not null |
-| `created at`    | datetime      | not null              |
-| `updated at`    | datetime      | not null              |
+| **column name** | **data type** | **details**             |
+|-----------------|---------------|-------------------------|
+| `id`            | bigint        | primary key, not null   |
+| `purchased`     | boolean       | not null, default: false|
+| `product_id`    | integer       | foreign key, not null   |
+| `consumer_id`   | integer       | foreign key, not null   |
+| `created at`    | datetime      | not null                |
+| `updated at`    | datetime      | not null                |
 * `belongs_to product`
 * `belongs_to user`
 * index on `[product_id, consumer_id], unique: true`
