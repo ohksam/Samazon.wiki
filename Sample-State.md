@@ -27,22 +27,22 @@
         id: 1,
         name: "Sam Oh",
         email: abc123@mail.com,
-        session_token: [FILTERED],
-        password_digest: [FILTERED]       
+        sessionToken: [FILTERED],
+        passwordDigest: [FILTERED]       
       },
       2: {
         id: 2,
         name: "John Cena",
         email: youcantsee@me.com,
-        session_token: [YOU CANT],
-        password_digest: [SEE ME]
+        sessionToken: [YOU CANT],
+        passwordDigest: [SEE ME]
       }
     },
     cartItems: {
       1: {
          id: 1,
-         product_id: 1,
-         consumer_id: 2
+         productId: 1,
+         consumerId: 2
       }
     },
     reviews: {
@@ -51,8 +51,8 @@
          title: "Best Sleep of my Life",
          body: "This is a great white noise machine - I live on a busy street, but this helps me sleep soundly through the night",
          rating: 9,
-         product_id: 1,
-         reviewer_id: 2
+         productId: 1,
+         reviewerId: 2
       }
     }
   },
