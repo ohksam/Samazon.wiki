@@ -4,7 +4,7 @@
 | **column name**   | **data type** | **details**               |
 |-------------------|---------------|---------------------------|
 | `id`              | bigint        | primary key, not null     |
-| `name`            | string        | indexed, not null,        |
+| `name`            | string        | not null                  |
 | `email`           | string        | indexed, not null, unique |
 | `session token`   | string        | indexed, not null, unique |
 | `password digest` | string        | not null                  |
