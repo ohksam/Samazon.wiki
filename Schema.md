@@ -26,7 +26,7 @@
 | `updated at`    | datetime      | not null                  |
 * `has_many reviews`
 * `has_many cart_items`
-* index on `name` (maybe price? if we're sorting/filtering by price on listings pages?)
+* ~~index on `name` (maybe price? if we're sorting/filtering by price on listings pages?)~~
 
 
 ## `Reviews`
